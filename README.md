@@ -134,6 +134,14 @@ JWT_SECRET=your_secret
 (ป้องกันผู้ใช้อื่นที่ไม่ได้อยู่ในงานมาเปลี่ยนสถานะงานตนเอง)
 2.Database task_status สำหรับกรณีที่ไม่อยากมีสถานะแค่ todo,in_progress,done ในอนาคต
 
+## Docker
+สามารถรันโปรเจกต์ทั้งหมด (API + Database) ได้ผ่าน Docker ด้วยคำสั่ง:
+### ครั้งแรก
+docker-compose up --build
+
+### ครั้งถัดไป
+docker-compose up
+
 ```
 
 ```
